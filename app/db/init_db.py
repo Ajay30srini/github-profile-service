@@ -1,5 +1,5 @@
 from app.db.session import engine, Base
-from app.db import models  # important to register tables
+from app.db import models  
 
 def init_db():
     """Creates all tables in the database."""

@@ -9,5 +9,5 @@ def health_check():
     return {"status": "ok"}
 
 
-# 🔥 THIS LINE CONNECTS /profiles TO FASTAPI
+
 app.include_router(profiles_router)
